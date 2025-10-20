@@ -1,0 +1,19 @@
+state,expected_goals_per_possession
+Shot within 6m,0.13169072173296584
+Shot,0.13047655339684325
+Exclusion,0.09587936818817114
+Swim_Off,0.08234605950607005
+Shot 6m+,0.05847330775862314
+6_metre_shot 6m+,0.03458000351713563
+6_metre_shot within 6m,0.0307408081680129
+FastBreak_shot within 6m,0.025614454607974756
+6_metre_shot,0.01471953200793914
+FastBreak_shot 6m+,0.0032018068259968445
+,0.0
+Penalty_shot within 6m,0.0
+Lost_Ball,0.0
+Penalty_shot,0.0
+Offensive_Foul,0.0
+Clock_Expired,0.0
+Ball_Under,0.0
+other,0.0
